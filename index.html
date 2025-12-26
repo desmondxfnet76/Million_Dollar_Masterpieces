@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Million Dollar Masterpieces | Jaysen's Art Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Righteous&family=Caveat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Decorative Background Elements -->
+    <div class="bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-text">Million Dollar</span>
+          <span class="logo-subtext">Masterpieces</span>
+        </div>
+        <div class="nav-links">
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#about" class="nav-link">Meet Jaysen</a>
+          <a href="#contact" class="nav-link">Buy Art!</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">✨ Holy Spirit Filled Artwork ✨</div>
+        <h1 class="hero-title">
+          <span class="title-line">Where Kid</span>
+          <span class="title-line">Drawings Become</span>
+          <span class="title-line highlight">Million Dollar Masterpieces!</span>
+        </h1>
+        <p class="hero-subtitle">
+          Original artwork by Jaysen • Each piece is one-of-a-kind • Priced for
+          kid's allowance survival
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="scrollToSection('gallery')">
+            <span>👀 See the Art</span>
+          </button>
+          <button class="btn btn-secondary" onclick="scrollToSection('about')">
+            <span>🎨 Meet the Artist</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Floating Art Previews -->
+      <div class="floating-art">
+        <div class="art-card float-1">
+          <div
+            class="art-placeholder"
+            style="
+              background: linear-gradient(135deg, #ffd93d 0%, #f6b93b 100%);
+            "
+          >
+            <span class="placeholder-icon">🎨</span>
+          </div>
+        </div>
+        <div class="art-card float-2">
+          <div
+            class="art-placeholder"
+            style="
+              background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            "
+          >
+            <span class="placeholder-icon">✏️</span>
+          </div>
+        </div>
+        <div class="art-card float-3">
+          <div
+            class="art-placeholder"
+            style="
+              background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+            "
+          >
+            <span class="placeholder-icon">🖍️</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Preview Section -->
+    <section class="gallery" id="gallery">
+      <div class="section-header">
+        <h2 class="section-title">The Collection</h2>
+        <p class="section-subtitle">
+          Scroll through masterpieces that got me in trouble at school!
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Gallery Item 1 -->
+        <div class="gallery-item large">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(135deg, #ffd93d 20%, #ff6b6b 80%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="gallery-item">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(135deg, #4ecdc4 0%, #556270 100%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="gallery-item">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 100%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="gallery-item tall">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="gallery-item">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="gallery-item">
+          <div class="artwork-frame">
+            <div
+              class="artwork-image"
+              style="
+                background: linear-gradient(135deg, #4ecdc4 0%, #ffd93d 100%);
+              "
+            >
+              <span class="artwork-placeholder">Your Art Here</span>
+            </div>
+            <div class="artwork-info">
+              <h3 class="artwork-title">Art Work Title</h3>
+              <p class="artwork-price">Art Price</p>
+              <button class="btn-small">Add to Cart 🛒</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-footer">
+        <button class="btn btn-outline">Load More Masterpieces 🎨</button>
+      </div>
+    </section>
+
+    <!-- Artist Bio Section -->
+    <section class="artist-bio" id="about">
+      <div class="bio-container">
+        <div class="bio-image-wrapper">
+          <div class="bio-frame">
+            <div class="bio-image">
+              <div class="bio-placeholder">
+                <span class="placeholder-text"
+                  >Jaysen's<br />Photo<br />Here!</span
+                >
+              </div>
+            </div>
+            <div class="frame-decoration"></div>
+          </div>
+          <div class="crayon-note">
+            <p class="crayon-text">The Artist at Work! 🖍️</p>
+          </div>
+        </div>
+
+        <div class="bio-content">
+          <div class="bio-header">
+            <span class="bio-label">Meet the Artist</span>
+            <h2 class="bio-title">Hi, my name is Jaysen!</h2>
+          </div>
+
+          <div class="bio-text">
+            <p class="bio-paragraph highlight-box">
+              I love to draw! I love to draw so much that I sometimes get in
+              trouble at school for drawing rather than doing my schoolwork.
+            </p>
+
+            <p class="bio-paragraph">
+              Having said that, my mother said that I need to get rid of some of
+              my drawings, so I thought about selling them.
+            </p>
+
+            <p class="bio-paragraph fun-text">
+              With that in mind, feast your eyes on my Holy Spirit-filled
+              artwork!
+            </p>
+
+            <p class="bio-paragraph call-out">
+              If you see something that you like, please feel free to purchase
+              it, as a kid needs money. 💰
+            </p>
+          </div>
+
+          <div class="bio-stats">
+            <div class="stat-item">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">Drawings Made</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">📝</span>
+              <span class="stat-label">School Warnings</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Spirit Filled</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" onclick="scrollToSection('contact')">
+            <span>💸 Support a Kid's Dreams</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artist's Mother Section -->
+    <section class="mother-note">
+      <div class="mother-container">
+        <div class="mother-header">
+          <span class="mother-label">A Word from Mom</span>
+          <h2 class="mother-title">The Story Behind the Art 💝</h2>
+        </div>
+
+        <div class="mother-content">
+          <div class="mother-message">
+            <div class="quote-mark">"</div>
+            <p class="mother-text">
+              Hello, I am the mother of the author and illustrator. My son has a
+              love for drawing. He draws when he is happy, and he draws when he
+              is sad. He draws to retain information. He also draws for
+              entertainment. He draws during class while he’s supposed to be
+              taking notes, and he draws while in church. My son loves to draw.
+            </p>
+
+            <p class="mother-text">
+              That being said, I encourage entrepreneurship and his desire to
+              learn about the concept of money. What better way to do this than
+              to create a business promoting the thing he loves to do must.
+            </p>
+
+            <p class="mother-text highlight">
+              I want Jaysen‘s artwork to inspire and serve as a reminder of the
+              choices we make. To my son, conquer the world! I believe in you!
+            </p>
+
+            <div class="mother-signature">
+              <p class="signature-text">With gratitude and blessings,</p>
+              <p class="signature-name">Brittany J 🙏</p>
+            </div>
+          </div>
+
+          <div class="mother-side-note">
+            <div class="note-card">
+              <h4>📚 Life Lessons</h4>
+              <ul>
+                <li>Following your passion</li>
+                <li>Managing resources</li>
+                <li>Sharing your gifts</li>
+                <li>Building confidence</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Buy Section -->
+    <section class="why-buy">
+      <div class="why-container">
+        <h2 class="section-title">Why Buy From Me?</h2>
+        <div class="reasons-grid">
+          <div class="reason-card">
+            <div class="reason-icon">🎨</div>
+            <h3>100% Original</h3>
+            <p>
+              Each drawing is one-of-a-kind, made with my own hands (and
+              sometimes tears when Mom yells)
+            </p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">✨</div>
+            <h3>Holy Spirit Filled</h3>
+            <p>
+              Every piece is blessed and created with love, joy, and a little
+              bit of classroom rebellion
+            </p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">💰</div>
+            <h3>Kid-Friendly Prices</h3>
+            <p>
+              Affordable enough that you won't need a million dollars (but
+              donations appreciated!)
+            </p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">📦</div>
+            <h3>Fast Shipping</h3>
+            <p>
+              I'll personally hand-deliver if you live nearby, or Mom will help
+              me mail it (for a fee)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    >
+
+    <!-- Contact/Purchase Section -->
+    <section class="contact" id="contact">
+      <div class="contact-container">
+        <div class="contact-header">
+          <h2 class="section-title">Let's Make a Deal!</h2>
+          <p class="section-subtitle">
+            Fill out the form and let's talk business (kid business, but still
+            business)
+          </p>
+        </div>
+
+        <form class="contact-form" id="purchaseForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="John Doe"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@email.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="artwork">Which Artwork Caught Your Eye?</label>
+            <select id="artwork" name="artwork" required>
+              <option value="">Choose a masterpiece...</option>
+              <option value="featured-1">Featured Masterpiece #1</option>
+              <option value="cool-2">Cool Drawing #2</option>
+              <option value="awesome-3">Awesome Art #3</option>
+              <option value="vertical-4">Vertical Wonder #4</option>
+              <option value="favorite-5">Favorite Piece #5</option>
+              <option value="special-6">Special Edition #6</option>
+              <option value="other">
+                Other / I want to commission something!
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="offer">Your Offer (In Dollars or Candy Bars)</label>
+            <input
+              type="text"
+              id="offer"
+              name="offer"
+              placeholder="$20 or 50 Snickers bars"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message to Jaysen</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me why you love my art, or what you'd like me to draw next!"
+            ></textarea>
+          </div>
+
+          <div id="formError" class="form-error"></div>
+          <div id="formSuccess" class="form-success"></div>
+
+          <button type="submit" class="btn btn-primary btn-large">
+            <span>🎨 Send My Offer!</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-logo">Million Dollar Masterpieces</h3>
+          <p>Original artwork by Jaysen</p>
+          <p class="footer-tagline">
+            Where kid drawings meet million dollar dreams! ✨
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery">View Gallery</a></li>
+            <li><a href="#about">About Jaysen</a></li>
+            <li><a href="#contact">Purchase Art</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>
+            Email:
+            <a href="mailto:jaysen@milliondollarmasterpieces.com"
+              >jaysen@milliondollarmasterpieces.com</a
+            >
+          </p>
+          <p>
+            Mom's Email:
+            <a href="brittany.n.joseph5477@gmail.com"
+              >brittany.n.joseph5477@gmail.com</a
+            >
+          </p>
+          <p>(Mom handles the serious stuff)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 Million Dollar Masterpieces. All drawings by Jaysen. All
+          rights reserved (except Mom has veto power).
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
